@@ -1,16 +1,31 @@
-## Hi there 👋
+# Olá, eu sou o Matheus 👋
 
-<!--
-**MatheusSimeonato/MatheusSimeonato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> "Não é a linguagem de programação que define o programador, mas sim sua lógica."
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Desenvolvedor **Front-End**
+- 🌱 Trabalho e estudo com **HTML, CSS e JavaScript**
+- 🎯 Focado em criar interfaces bonitas, funcionais e com boa lógica por trás
+- 📫 Como me encontrar: *adicione aqui seu LinkedIn, e-mail ou outro contato*
+
+## 🛠️ Tecnologias
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MatheusSimeonato&show_icons=true&theme=radical" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusSimeonato&layout=compact&theme=radical" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=MatheusSimeonato&theme=radical" alt="streak stats" />
+</p>
+
+---
