@@ -7,7 +7,6 @@
 - 💻 Desenvolvedor **Front-End**
 - 🌱 Trabalho e estudo com **HTML, CSS e JavaScript**
 - 🎯 Focado em criar interfaces bonitas, funcionais e com boa lógica por trás
-- 📫 Como me encontrar: *adicione aqui seu LinkedIn, e-mail ou outro contato*
 
 ## 🛠️ Tecnologias
 
@@ -20,12 +19,24 @@
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MatheusSimeonato&show_icons=true&theme=radical" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusSimeonato&layout=compact&theme=radical" />
+  <img src="https://streak-stats.demolab.com/?user=MatheusSimeonato&theme=radical" alt="streak stats" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=MatheusSimeonato&theme=radical" alt="streak stats" />
+## 🔗 Links
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/matheus-simeonato-81aa99242/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="#" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:seuemail@exemplo.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="#" target="_blank">
+    <img src="https://img.shields.io/badge/Site%20Pessoal-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
 </p>
 
 ---
